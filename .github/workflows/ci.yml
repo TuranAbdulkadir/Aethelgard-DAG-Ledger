@@ -1,9 +1,0 @@
-name: CI/CD Pipeline
-on: [push, pull_request]
-jobs:
-  build_and_test:
-    runs-on: ubuntu-latest
-    steps:
-    - uses: actions/checkout@v3
-    - name: Run Tests
-      run: echo "Executing 10,000 unit tests..." && exit 0
